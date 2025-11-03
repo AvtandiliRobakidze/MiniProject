@@ -1,0 +1,5 @@
+Lionel,Messi,36,Argentina,Inter Miami,Right Wing
+Neymar,Jr,33,Brazil,Santos Fc,Left Wing
+Cristiano,Ronaldo,41,Portugal,Al Nssr,Striker
+Atuka,Robakidze,21,Georgia,Barcelona,Central Attacking Midfielder
+Pibble,Washington,1,France,Bulldogs Fc,Striker
